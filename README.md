@@ -1,4 +1,4 @@
-SpendLens – Expense Management Web Application
+🔗 SpendLens – Expense Management Web Application
 
 SpendLens is a modern web-based expense management application designed to help users track, organize, and understand their spending. It provides a centralized interface for recording expenses, monitoring financial activity, managing categories, and gaining useful insights into spending patterns.
 
